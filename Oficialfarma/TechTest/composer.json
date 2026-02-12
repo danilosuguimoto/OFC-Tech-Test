@@ -1,0 +1,20 @@
+{
+    "name": "oficialfarma/module-tech-test",
+    "description": "Adds custom features for the application for testing purposes",
+    "type": "magento2-module",
+    "version": "1.0.0",
+    "require": {
+        "magento/module-customer": "*"
+    },
+    "license": [
+        "Proprietary"
+    ],
+    "autoload": {
+        "files": [
+            "registration.php"
+        ],
+        "psr-4": {
+            "Oficialfarma\\TechTest\\": ""
+        }
+    }
+}
