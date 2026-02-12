@@ -1,0 +1,23 @@
+<!--@subject {{trans "New Customer Registration"}} @-->
+<!--@vars
+{
+"var customerFisrtName":"Customer First Name"
+"var customerLastName":"Customer Last Name"
+"var customerEmail":"Customer Email"
+}
+@-->
+{{template config_path="design/email/header_template"}}
+
+<p>{{trans "A new customer has succesfully registered in the store."}}</p>
+<p>
+    <p>
+        {{trans "Customer Data:"}}
+    </p>
+    <ul>
+        <li><strong>{{trans "First Name:"}}</strong> {{var customerFirstName}}</li>
+        <li><strong>{{trans "Last Name:"}}</strong> {{var customerLastName}}</li>
+        <li><strong>{{trans "Email:"}}</strong> {{var customerEmail}}</li>
+    </ul>
+</p>
+
+{{template config_path="design/email/footer_template"}}

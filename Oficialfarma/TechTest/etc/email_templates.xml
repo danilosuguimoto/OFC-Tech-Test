@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<!-- 
+/**
+ * Oficialfarma_TechTest
+ *
+ * @author Danilo Suguimoto <danilo.suguimoto@hugeinc.com>
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Email:etc/email_templates.xsd">
+    <template id="new_customer_custom_email" label="New Customer Custom Email" file="new_customer_custom_email.html" type="html" module="Oficialfarma_TechTest" area="frontend"/>
+</config>
